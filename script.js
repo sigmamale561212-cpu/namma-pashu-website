@@ -72,6 +72,7 @@
   }
   document.addEventListener('click', e => {
     const wa = e.target.closest('.wa-link'); if (wa) track('whatsapp_click', { place: wa.classList.contains('fab-wa') ? 'floating' : 'page' });
+    if (e.target.closest('.community-join')) track('whatsapp_community_join_click');
     const join = e.target.closest('a[href="#pilot"]'); if (join) track('join_pilot_click');
   });
   // image skeleton: shimmer until each image has loaded
