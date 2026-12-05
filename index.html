@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261206b">
+<link rel="stylesheet" href="styles.css?v=20261206c">
 </head>
 <body>
 
@@ -197,7 +197,7 @@
     <div class="empty-state hidden" id="marketEmpty">
       <svg class="icon"><use href="#i-search"/></svg>
       <h3 data-kn="ಹೊಂದುವ ಮಾದರಿ ಪಟ್ಟಿಗಳಿಲ್ಲ" data-en="No sample listings match">ಹೊಂದುವ ಮಾದರಿ ಪಟ್ಟಿಗಳಿಲ್ಲ</h3>
-      <p data-kn="ಬೇರೆ ಪದ ಅಥವಾ ಫಿಲ್ಟರ್ ಪ್ರಯತ್ನಿಸಿ." data-en="Try a different word or filter.">ಬೇರೆ ಪದ ಅಥವಾ ಫಿಲ್ಟರ್ ಪ್ರಯತ್ನಿಸಿ.</p>
+      <p data-kn="ಈ ಪ್ರದೇಶಕ್ಕೆ ಇನ್ನೂ ಮಾದರಿ ಪಟ್ಟಿಗಳಿಲ್ಲ. ನಿಜವಾದ ಪಟ್ಟಿಗಳು ಪೈಲಟ್ ಆರಂಭವಾದ ನಂತರ ಬರುತ್ತವೆ." data-en="No sample listings for this area yet. Real listings will appear after the pilot starts.">ಈ ಪ್ರದೇಶಕ್ಕೆ ಇನ್ನೂ ಮಾದರಿ ಪಟ್ಟಿಗಳಿಲ್ಲ. ನಿಜವಾದ ಪಟ್ಟಿಗಳು ಪೈಲಟ್ ಆರಂಭವಾದ ನಂತರ ಬರುತ್ತವೆ.</p>
       <button type="button" class="button button-outline button-small" id="resetFilters" data-kn="ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ" data-en="Clear filters">ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ</button>
     </div>
   </div>
@@ -391,7 +391,7 @@
         <div class="field"><label for="fullName"><span data-kn="ನಿಮ್ಮ ಹೆಸರು" data-en="Full name">ನಿಮ್ಮ ಹೆಸರು</span><i aria-hidden="true">*</i></label><input id="fullName" name="name" maxlength="100" autocomplete="name" aria-describedby="err-name" placeholder="ಉದಾ: ಬಸವರಾಜು / Basavaraju" data-kn-placeholder="ಉದಾ: ಬಸವರಾಜು" data-en-placeholder="e.g. Basavaraju"><p class="err" id="err-name" role="alert"></p></div>
         <div class="field"><label for="phone"><span data-kn="ಮೊಬೈಲ್ / WhatsApp ಸಂಖ್ಯೆ" data-en="Mobile / WhatsApp number">ಮೊಬೈಲ್ / WhatsApp ಸಂಖ್ಯೆ</span><i aria-hidden="true">*</i></label><input id="phone" name="phone" inputmode="tel" autocomplete="tel" maxlength="18" aria-describedby="err-phone" placeholder="10 ಅಂಕಿಗಳ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ" data-kn-placeholder="10 ಅಂಕಿಗಳ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ" data-en-placeholder="10-digit mobile number"><p class="err" id="err-phone" role="alert"></p></div>
         <div class="field"><label for="district"><span data-kn="ಜಿಲ್ಲೆ" data-en="District">ಜಿಲ್ಲೆ</span><i aria-hidden="true">*</i></label><div class="select-field"><select id="district" name="district" aria-describedby="err-district"></select><svg class="icon"><use href="#i-chevron"/></svg></div><p class="err" id="err-district" role="alert"></p></div>
-        <div class="field"><label for="taluk"><span data-kn="ತಾಲ್ಲೂಕು" data-en="Taluk">ತಾಲ್ಲೂಕು</span></label><input id="taluk" name="taluk" maxlength="60" placeholder="ತಾಲ್ಲೂಕು ಬರೆಯಿರಿ" data-kn-placeholder="ತಾಲ್ಲೂಕು ಬರೆಯಿರಿ (ಐಚ್ಛಿಕ)" data-en-placeholder="Your taluk (optional)"></div>
+        <div class="field"><label for="taluk"><span data-kn="ತಾಲ್ಲೂಕು" data-en="Taluk">ತಾಲ್ಲೂಕು</span></label><div class="select-field"><select id="taluk" name="taluk" disabled></select><svg class="icon"><use href="#i-chevron"/></svg></div></div>
         <div class="field"><label for="role"><span data-kn="ನೀವು ಯಾರು?" data-en="Your role">ನೀವು ಯಾರು?</span><i aria-hidden="true">*</i></label><div class="select-field"><select id="role" name="role" aria-describedby="err-role"></select><svg class="icon"><use href="#i-chevron"/></svg></div><p class="err" id="err-role" role="alert"></p></div>
         <div class="field"><label for="interest"><span data-kn="ಆಸಕ್ತಿಯ ಪಶು" data-en="Livestock of interest">ಆಸಕ್ತಿಯ ಪಶು</span></label><div class="select-field"><select id="interest" name="interest"></select><svg class="icon"><use href="#i-chevron"/></svg></div></div>
       </div>
@@ -491,6 +491,6 @@
 <a class="fab-wa wa-link" href="https://wa.me/919380139133" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
 <a class="fab-join" id="fabJoin" href="#pilot" aria-hidden="true" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-sprout"/></svg><span data-kn="ಪೈಲಟ್‌ಗೆ ಸೇರಿ" data-en="Join the pilot">ಪೈಲಟ್‌ಗೆ ಸೇರಿ</span></a>
 <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
-<script src="script.js?v=20261206b"></script>
+<script src="script.js?v=20261206c"></script>
 </body>
 </html>
