@@ -120,7 +120,7 @@
   /* ---------- WhatsApp links: pre-filled message in the page language ---------- */
   const setWa = () => {
     const t = lang === 'en' ? 'Hello Namma Pashu, I would like to know more.' : 'ನಮಸ್ಕಾರ, ನಮ್ಮ ಪಶು ಬಗ್ಗೆ ಹೆಚ್ಚು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ.';
-    $$('.wa-link').forEach(a => { a.href = 'https://wa.me/919900464353?text=' + encodeURIComponent(t); });
+    $$('.wa-link').forEach(a => { a.href = 'https://wa.me/919380139133?text=' + encodeURIComponent(t); });
   };
   rerenderHooks.push(setWa); setWa();
 
